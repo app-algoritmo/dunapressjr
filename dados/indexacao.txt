@@ -2,8 +2,8 @@ DUNA PRESS — CLASSIFICAÇÃO DE INDEXAÇÃO
 ==============================================================
 Piso editorial: 300 palavras · vazio: <40
 
-Acervo total ............  20642
-Indexado (o jornal) .....   6454    31.3%
+Acervo total ............  20650
+Indexado (o jornal) .....   6462    31.3%
 noindex, follow .........  14024    67.9%
 410 Gone (vazios) .......    164     0.8%
   dos indexados, preservados por tráfego: 134
@@ -45,14 +45,14 @@ O QUE SOBRA, POR ANO
   2023       1564    5053    ██████████████████████████
   2024       1156    2006    ███████████████████
   2025        604     606    ██████████
-  2026       1463    1647    ████████████████████████
+  2026       1471    1655    █████████████████████████
 
 O QUE SOBRA, POR EDITORIA
 --------------------------------------------------------------
   Brasil                 455 de 10734     4.2%
-  Mundo                 1660 de 3071     54.1%
-  Cultura               1379 de 1802     76.5%
-  Economia               635 de 1392     45.6%
+  Mundo                 1665 de 3076     54.1%
+  Cultura               1380 de 1803     76.5%
+  Economia               637 de 1394     45.7%
   Ciência & Saúde        849 de 1231     69.0%
   Política               240 de 1044     23.0%
   Esportes               596 de 649      91.8%
