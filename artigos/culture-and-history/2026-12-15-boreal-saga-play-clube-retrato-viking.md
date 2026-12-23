@@ -1,7 +1,7 @@
 ---
 title: "Boreal Saga Play abre o Clube Boreal, lança o Retrato Viking e redesenha o mapa do mundo viking"
-subtitle: "A assinatura opcional custa 59 coroas norueguesas por mês e tira os anúncios; a leitura das histórias e os jogos continuam gratuitos, segundo o site"
-description: "O Boreal Saga Play, site norueguês de histórias e jogos nórdicos, abriu assinatura sem anúncios, lançou o Retrato Viking a partir de foto do visitante e redesenhou o mapa em tela cheia."
+subtitle: "A assinatura opcional tira os anúncios; a leitura das histórias e os jogos continuam gratuitos, segundo o site"
+description: "O Boreal Saga Play, site de histórias e jogos nórdicos, abriu assinatura sem anúncios, lançou o Retrato Viking a partir de foto do visitante e redesenhou o mapa em tela cheia."
 date: 2026-12-15
 status: publish
 author: "Redação Duna Press"
@@ -24,17 +24,17 @@ tags:
   - jogos
 ---
 
-O Boreal Saga Play, site norueguês de histórias e jogos sobre a mitologia nórdica e a Era Viking, abriu o Clube Boreal, uma assinatura opcional sem anúncios, e lançou o Retrato Viking, ferramenta que transforma a foto do visitante em um retrato de guerreira ou guerreiro, segundo o site. A leitura das histórias e os jogos continuam gratuitos.
+O Boreal Saga Play, site de histórias e jogos sobre a mitologia nórdica e a Era Viking, abriu o Clube Boreal, uma assinatura opcional sem anúncios, e lançou o Retrato Viking, ferramenta que transforma a foto do visitante em um retrato de guerreira ou guerreiro, segundo o site. A leitura das histórias e os jogos continuam gratuitos.
 
-O Boreal Saga Play foi criado por Paulo Fernando de Barros, colaborador da Duna Press. O que o texto descreve vem do próprio site.
+As informações deste texto vêm das páginas públicas do próprio site.
 
 ## O Clube
 
-O Clube custa 59 coroas norueguesas por mês ou 590 por ano, com sete dias de teste grátis. O titular é um adulto com conta no Álbum de figurinhas do site, e a assinatura cobre até quatro jogadores na mesma conta. Os benefícios são a navegação sem anúncios, pacotes extras de figurinhas, um certificado imprimível e cinco retratos vikings por mês. O pagamento é feito por cartão, em página própria do Stripe.
+A assinatura pode ser mensal ou anual e começa com sete dias de teste grátis. O titular é um adulto com conta no Álbum de figurinhas do site, e a assinatura cobre até quatro jogadores na mesma conta. Os benefícios são a navegação sem anúncios, pacotes extras de figurinhas, um certificado imprimível e cinco retratos vikings por mês. O pagamento é feito por cartão, em página de pagamento própria.
 
 ## O Retrato Viking
 
-O visitante envia uma foto e escolhe quem aparece no retrato, guerreira ou guerreiro, além do estilo, do reino, do capacete e da arma. Segundo o site, os capacetes seguem a arqueologia e não têm chifres, e a foto não é guardada. Quem não assina o Clube pode comprar créditos avulsos, em pacotes de 5, 15 ou 40 retratos, por 19, 49 ou 99 coroas, sem prazo de validade. A ferramenta gratuita Foto Viking, que não usa o rosto, continua disponível.
+O visitante envia uma foto e escolhe quem aparece no retrato, guerreira ou guerreiro, além do estilo, do reino, do capacete e da arma. Segundo o site, os capacetes seguem a arqueologia e não têm chifres, e a foto não é guardada. Quem não assina o Clube pode comprar créditos avulsos, em pacotes de 5, 15 ou 40 retratos, sem prazo de validade. A ferramenta gratuita Foto Viking, que não usa o rosto, continua disponível.
 
 O retrato faz parte da Oficina Viking, área do site com outras ferramentas de uso livre: o nome do visitante escrito em runas, um nome viking com significado, o teste "qual deus nórdico é você" e uma linha do tempo das histórias.
 

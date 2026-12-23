@@ -1,19 +1,19 @@
 ---
 title: "Boreal Saga Play ganha conta opcional, troca de figurinhas entre jogadores e jogos de explorar em 3D"
-subtitle: "O site de histórias e jogos nórdicos, em quatro idiomas, também recebeu suporte a controle, loja e doações."
-description: "O Boreal Saga Play, ganhou conta com e-mail, mural de trocas de figurinhas e jogos 3D."
+subtitle: "O site de histórias e jogos nórdicos, em quatro idiomas, também recebeu suporte a controle, loja e doações; nenhum estudo independente avaliou o efeito dos jogos"
+description: "O Boreal Saga Play ganhou conta sem senha, mural de trocas de figurinhas e dois jogos 3D, segundo o site. Nenhum estudo avaliou o efeito dos jogos."
 date: 2026-12-08
 status: publish
 author: "Redação Duna Press"
 categories: "cultura"
-formato: reportagem
+formato: explicador
 proveniencia: humano
 revisor: Paulo Fernando de Barros
 fonte_primaria: "https://borealsagaplay.com/"
-fonte_nome: "Boreal Saga Play (páginas públicas e página de novidades) e relato do editor"
+fonte_nome: "Boreal Saga Play (páginas públicas e página de novidades) e relato do responsável pelo site"
 data_do_fato: 2026-12-08
-featuredImage: "https://images.unsplash.com/photo-1796687956896-677c3f583a01?w=1200&auto=format&fit=crop&q=75"
-photoAuthor: "Boreal Saga Play"
+featuredImage: ""
+photoAuthor: ""
 photoSource: "Unsplash"
 tags:
   - boreal-saga-play
@@ -25,9 +25,9 @@ tags:
   - cultura-digital
 ---
 
-O Boreal Saga Play, site de mitologia nórdica, sagas e Era Viking, tem hoje 927 histórias e o mesmo número de jogos, cada história com o seu, em inglês, português, norueguês e espanhol, segundo o site. Desde a última reportagem da Duna Press sobre ele, em 29 de novembro, o site ganhou um novo tipo de jogo, conta opcional, troca de figurinhas entre jogadores e suporte a controle.
+O Boreal Saga Play, site de mitologia nórdica, sagas e Era Viking, tem hoje 927 histórias e o mesmo número de jogos, cada história com o seu, em português, inglês, norueguês e espanhol, segundo o site. Desde a última reportagem sobre ele, em 29 de novembro, o site ganhou um novo tipo de jogo, conta opcional, troca de figurinhas entre jogadores e suporte a controle. Segundo o responsável pelo site, chegam 13 histórias novas por semana.
 
-O site foi criado por Paulo Fernando de Barros, que também é o editor da Duna Press. O que o texto descreve vem do próprio site e do editor.
+O que o texto descreve vem do próprio site e do relato do seu responsável.
 
 ## Jogos em que o jogador caminha pelo cenário
 
@@ -37,21 +37,24 @@ Os jogos funcionam com o dedo na tela, com o teclado ou com controle, e os jogos
 
 ## Conta sem senha e uma página pessoal
 
-A conta é opcional, vale para maiores de 13 anos e o acesso é por um link enviado ao e-mail. Ela serve para levar o álbum de figurinhas e o progresso nos jogos a outros aparelhos e dá acesso à "Minha Página". O site informa que o jogador pode apagar tudo quando quiser. Sem conta, o álbum continua funcionando e fica salvo no aparelho.
+A conta é opcional, vale para maiores de 13 anos e dispensa senha: o acesso é por um link enviado ao e-mail. Ela serve para levar o álbum de figurinhas e o progresso nos jogos a outros aparelhos e dá acesso à "Minha Página". O site informa que o jogador pode apagar tudo quando quiser. Sem conta, o álbum continua funcionando e fica salvo no aparelho.
 
 ## Álbum com repetidas, mercador e mural de trocas
 
 Cada história vira uma figurinha com raridade, e o álbum digital passou a tratar as repetidas. O jogador pode guardá-las ou queimá-las em "brasas", e o Mercador troca brasas por uma figurinha que falta. Desde 1º de dezembro existe também um mural em que jogadores publicam ofertas.
 
-Segundo as regras publicadas, o valor segue a raridade, só há mensagens prontas, os apelidos saem de uma lista pronta e nenhuma figurinha vale dinheiro. Há limites, como uma figurinha lendária por semana por pessoa, e a troca exige uma conta com alguns dias de existência. O editor informa que a troca ainda está em fase de testes com contas reais.
+Segundo as regras publicadas, o valor segue a raridade, só há mensagens prontas, os apelidos saem de uma lista pronta e nenhuma figurinha vale dinheiro. Há limites, como uma figurinha lendária por semana por pessoa, e a troca exige uma conta com alguns dias de existência. O responsável pelo site informa que a troca ainda está em fase de testes com contas reais.
 
+## As histórias e a seção sobre o que fica incerto
 
-## Tecnologia e empresas por trás do site
+As histórias recentes trazem uma seção chamada "O que fica incerto", que separa o que as fontes sustentam do que é tradição ou hipótese. As ilustrações são geradas por inteligência artificial, o que o site informa em suas páginas de termos e de princípios editoriais.
 
-O site é estático, gerado por um programa próprio em Python. O domínio, o e-mail e o poderoso servidor que guarda contas e álbuns ficam em Oslo, provedor norueguês. Os jogos usam uma biblioteca de código aberto. A figurinha em 3D e em realidade aumentada usa arquivos GLB e o componente model-viewer, também de código aberto, e o cinema de realidade virtual funciona no celular, com ou sem óculos.
+## Tecnologia
 
-A loja de produtos usa a Fourthwall, e as doações passam pelo Stripe. O site usa o Google Analytics, só com consentimento nos países europeus, e anúncios do Google AdSense. A portabilidade dos arquivos em 3D permite reaproveitá-los em um aplicativo, que o editor já indicou pretender fazer.
+O site é estático, gerado por um programa próprio em Python. Os jogos usam a biblioteca de código aberto Three.js. A figurinha em 3D e em realidade aumentada usa arquivos GLB e o componente model-viewer, também de código aberto, e o cinema de realidade virtual funciona no celular, com ou sem óculos.
 
-## O que ainda esta por vir?
+A portabilidade dos arquivos em 3D permite reaproveitá-los em um aplicativo, que o responsável pelo site já indicou pretender fazer.
 
-Os estudos citados nas reportagens anteriores da Duna Press sobre jogos, realidade aumentada e realidade virtual no ensino medem outras ferramentas, e nenhum deles avaliou o Boreal Saga Play. O Clube de assinantes e o programa de afiliados da loja aparecem como "em breve" na Minha Página.
+## O que ainda não se sabe
+
+O site não divulga números de visitantes, de contas criadas ou de trocas feitas. Os estudos citados nas reportagens anteriores sobre jogos, realidade aumentada e realidade virtual no ensino medem outras ferramentas, e nenhum deles avaliou o Boreal Saga Play. O Clube de assinantes e o programa de afiliados da loja aparecem como "em breve" na Minha Página.
